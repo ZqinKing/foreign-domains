@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-12-02T13:58:32+00:00",
+  "source": {
+    "url": "https://cdn.jsdelivr.net/gh/Loyalsoldier/v2ray-rules-dat@release/gfw.txt",
+    "sha256": "d58abf1f9c1bb9a1bc98e3af0502028e51a0dc724aef386dee8c64d172787cce",
+    "size_bytes": 60286,
+    "line_count": 4484
+  },
+  "count": 4484,
+  "artifacts": {
+    "gfw.txt": "上游 gfw.txt 的镜像",
+    "gfw-meta.json": "构建时间、数量和校验结果"
+  }
+}
